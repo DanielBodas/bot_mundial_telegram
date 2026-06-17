@@ -1,0 +1,92 @@
+# Variables de entorno
+
+.env
+.env.*
+!.env.example
+
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Extensiones compiladas
+
+*.so
+*.pyd
+*.dll
+
+# Distribución / empaquetado
+
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+*.egg
+
+# Entornos virtuales
+
+venv/
+.venv/
+env/
+ENV/
+
+# Logs
+
+*.log
+
+# Cobertura y testing
+
+.coverage
+.coverage.*
+.pytest_cache/
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# VS Code
+
+.vscode/
+
+# PyCharm
+
+.idea/
+*.iml
+
+# Archivos del sistema
+
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+
+*.tmp
+*.temp
+
+# Configuración local
+
+local_settings.py
+
+# Bases de datos locales
+
+*.db
+*.sqlite3
+
+# Archivos generados por la aplicación
+
+data/
+output/
+exports/
+reports/
